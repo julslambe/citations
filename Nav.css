@@ -1,0 +1,21 @@
+nav#panel{
+	border: 1px solid firebrick;
+	background: #FFF9;
+	max-width: max-content;
+	position: fixed;
+	top: 1rem;
+	left: 1rem;
+}
+nav#panel a {
+	color: inherit;
+	color: #f1357a;
+	text-decoration: none;
+	padding: 0.5rem;
+}
+nav#panel a:hover{
+	background: #f1357a;
+	color: #FFF;
+}
+nav#panel a:visited{
+	text-decoration: line-through;
+}
