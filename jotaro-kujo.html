@@ -38,6 +38,17 @@
         <source src="jotaro.mp4" type="video/mp4">
     </video>
 
+    <button id="sound-btn" onclick="toggleSound()">🔇 Activer le son</button>
+
+<script>
+    function toggleSound() {
+        const video = document.getElementById("bg-video");
+        const btn = document.getElementById("sound-btn");
+        video.muted = !video.muted;
+        btn.textContent = video.muted ? "🔇 Activer le son" : "🔊 Couper le son";
+    }
+</script>
+
     <!--navigation-->
     <nav>
         <a href="kongfu-panda.html">prev</a>
