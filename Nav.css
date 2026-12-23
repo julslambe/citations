@@ -19,3 +19,104 @@ nav#panel a:hover{
 nav#panel a:visited{
 	text-decoration: line-through;
 }
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #111;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+.scene {
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* TEXTE */
+
+.text {
+    color: white;
+    text-align: center;
+    opacity: 0;
+    transform: scale(0.8);
+    animation: showText 1s ease forwards;
+    animation-delay: 2.5s;
+    z-index: 1;
+}
+
+.text h1 {
+    font-size: 80px;
+    letter-spacing: 8px;
+}
+
+.text p {
+    font-size: 24px;
+    margin-top: 15px;
+}
+
+/* JONATHAN */
+
+.jonathan {
+    position: absolute;
+    height: 90vh;
+    right: -600px;
+    bottom: 0;
+    z-index: 3;
+
+    animation: jonathanEnter 1.5s ease forwards;
+}
+
+/* IMPACT */
+
+.impact {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border: 3px solid white;
+    border-radius: 50%;
+    opacity: 0;
+    z-index: 4;
+
+    animation: hit 0.5s ease 1.5s forwards;
+}
+
+/* ANIMATIONS */
+
+@keyframes jonathanEnter {
+    0% {
+        right: -600px;
+    }
+
+    100% {
+        right: 5%;
+    }
+}
+
+@keyframes hit {
+    0% {
+        transform: scale(0);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(8);
+        opacity: 0;
+    }
+}
+
+@keyframes showText {
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
